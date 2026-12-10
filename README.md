@@ -185,8 +185,8 @@ git checkout develop
 
 # 3. Configurar la base de datos en src/main/resources/application.properties
 
-# 4. Ejecutar
-./mvnw spring-boot:run
+# 4. Ejecutar (Windows PowerShell)
+.\mvnw.cmd spring-boot:run
 ```
 
 ### `application.properties` de ejemplo
